@@ -1,0 +1,7 @@
+Summary:
+- streamlit → interactive web app
+- pandas → data manipulation
+- numpy → numerical computation
+- matplotlib → base plotting
+- seaborn → styled visualization
+- pickle → load ML models and scalers
